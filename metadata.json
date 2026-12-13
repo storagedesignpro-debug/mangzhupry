@@ -1,0 +1,6 @@
+{
+  "name": "StorageDesign Creative AI Studio",
+  "description": "Platform asisten produksi visual, konten komersial, dan aset kreatif all-in-one bertenaga AI generasi terbaru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
